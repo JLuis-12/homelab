@@ -22,7 +22,7 @@ A virtualized security operations lab built on a single Windows 11 PC to practic
 | RAM | 64 GB DDR4-3200 |
 | Storage | 3.6 TB (approx. 2.2 TB free) |
 | OS | Windows 11 Home |
-| Hypervisor | VMware Workstation Pro (free) |
+| Hypervisor | VMware Workstation Pro 26H2 (free), running on Windows Hypervisor Platform |
 
 Windows 11 Home does not include Hyper-V, so VMware Workstation Pro was chosen as the hypervisor.
 
@@ -45,9 +45,9 @@ Windows 11 Home does not include Hyper-V, so VMware Workstation Pro was chosen a
 | VM | RAM | Role |
 |---|---|---|
 | pfSense | 2 GB | Firewall / router for the lab LAN |
-| Windows Server (evaluation) | 4 GB | Active Directory domain controller, DNS |
+| Windows Server 2025 (evaluation) | 4 GB | Active Directory domain controller, DNS |
 | Windows 11 Enterprise (evaluation) | 4 GB | Domain-joined workstation |
-| Ubuntu Server + Wazuh | 8 GB | SIEM / log collection |
+| Ubuntu Server 24.04 LTS + Wazuh | 8 GB | SIEM / log collection |
 | Kali Linux | 4 GB | Attacker machine |
 
 Total: about 22 GB of RAM, leaving plenty for the host.
@@ -56,8 +56,8 @@ Total: about 22 GB of RAM, leaving plenty for the host.
 
 | Session | Topic | Status |
 |---|---|---|
-| 1 | Planning: hardware review, network design | Done |
-| 2 | Install VMware Workstation Pro, download ISOs | In progress |
+| 1 | Planning: hardware review, network design ([notes](docs/session-01-planning.md)) | Done |
+| 2 | Install VMware, build isolated lab network, download and verify ISOs ([notes](docs/session-02-vmware-network-isos.md)) | Done |
 | 3 | pfSense and isolated lab network | Planned |
 | 4 | Windows Server and Active Directory | Planned |
 | 5 | Windows 11 client joined to the domain | Planned |
